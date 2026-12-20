@@ -5,13 +5,13 @@
 class Toolset < Formula
   desc "Toolset helps to keep a project-specific tools"
   homepage "https://github.com/kazhuravlev/toolset"
-  version "0.43.0"
+  version "0.43.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/kazhuravlev/toolset/releases/download/v0.43.0/toolset_Darwin_arm64.tar.gz"
-      sha256 "9adf5dcfa0086fca391be6ed44eb19ddbe21eb1c88be94e366da4733f3d1fa47"
+      url "https://github.com/kazhuravlev/toolset/releases/download/v0.43.1/toolset_Darwin_arm64.tar.gz"
+      sha256 "028cdaed83ef88d1abc94e7409cd79b076668d19086179b9a9a0ee833a8d46d6"
 
       define_method(:install) do
         bin.install "toolset"
@@ -21,8 +21,8 @@ class Toolset < Formula
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kazhuravlev/toolset/releases/download/v0.43.0/toolset_Linux_arm64.tar.gz"
-      sha256 "ccfaccb0c88c0fea3b38ef3ce8b37abf57280400b204d2a027fca2093e524d25"
+      url "https://github.com/kazhuravlev/toolset/releases/download/v0.43.1/toolset_Linux_arm64.tar.gz"
+      sha256 "55203984c583ba872b2a72ff00ab7c27723b603b55413ef3e000d4fbb6b2eed0"
       define_method(:install) do
         bin.install "toolset"
       end
